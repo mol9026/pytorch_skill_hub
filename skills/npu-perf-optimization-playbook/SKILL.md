@@ -84,5 +84,6 @@ compile 融合 9.84us < F.gelu eager 21.6 < bare-triton 51 < eager 展开 187
 
 - 测量脚本：`~/scripts/aligned_20261105/`（align_v4.py 含完整采集-计时-profile 流程）
 - 证据模板：`~/evidence/p0_*_verdict.json`（每个定案的 json 格式）
-- 完整背景：`docs/NPU性能优化指南_内网报告合成版.md`（GPU 侧原始指南）+
-  `docs/P0P1P2执行状态总表.md`（执行状态与证伪记录）
+- 完整背景：GPU 侧原始指南与执行状态表存放在项目交付文档
+  （00_交付文档/4模型性能优化项目_202611/，个人交付目录，非本 hub）；本 skill
+  的 knowledge 已内联关键结论，脱离那些文档可独立使用

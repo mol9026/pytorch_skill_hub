@@ -13,7 +13,10 @@
 | NPU 用例挂了，想知道根因 | `torch-npu-test-failure-diagnose` | 只读日志分析，定位 torch_npu/CANN/上游 |
 | 模型图模式输出不对（cos 降/NaN/不确定） | `torch-npu-test-failure-diagnose` → `npu-precision-toolkit` | 先读日志，再跑实验验证 |
 | 上线前确认精度没退化 | `npu-precision-toolkit`（watchdog 门禁） | exit code 即门禁 |
+| **换 CANN/torch_npu 版本/重装环境后验收** | `npu-env-gate`（g13 门禁） | 3 分钟 4 项检查，专抓 g12 漏检的静默劣化 |
 | 验证一个新模型的图模式精度 | `puncture-model-verify` | 穿刺标准协议 + 13 个模板 |
+| **按 GPU 口径重采对齐数据/发数据包** | `npu-align-gpu-format` | n_params 硬检查 + 4 目录格式 + 逐次 kernel，防口径缺口返工 |
+| **性能优化（dev_gap/加速比/GPU 差距）** | `npu-perf-optimization-playbook` | P0/P1/P2 三层归因 + 已证伪方向清单，防重走弯路 |
 | 一个修复要定案/提 PR | `red-green-validation` | 隔离红绿灯，防止"修复不存在的问题"（rc2/rc3 教训） |
 | 服务器乱了/要备份/阶段收尾 | `server-workspace-hygiene` | 巡检→归档→备份→同步四步 |
 | 工作中沉淀了脚本/模板想共享 | `skill-harvest` | 三关判定 + 标准脚手架 |
@@ -67,6 +70,12 @@
   - `templates/puncture_args/`：13 个模型的 build_args 模板
   - `knowledge/fingerprints.md`：缺陷指纹库（**含 2 个归因修正的显著标注**，防止重蹈 rc2/rc3 覆辙）
 - **边界**：需要真机编译执行；PC 侧只能读证据。所有路径已 env 化（`NPU_EVIDENCE_DIR` 等）。
+
+### npu-env-gate（环境验收层）
+
+- **定位**：CANN/torch_npu/triton-ascend 版本组合的**验收门禁**（g13 标准，3 分钟）。g12 只测 1 层，会漏检三类静默劣化：≥3 层单图精度缺陷、reduction 融合 kernel 退化（10x）、select_algorithm 签名漂移——2026-10 环境重建中 g12 漏检 3 天，污染全部性能数据。
+- **核心能力**：`scripts/g13_gate.py` 一键 5 项（环境自报/g12/3+16 层 cos/LN kernel 计时/清缓存编译冒烟），exit code 即结论；版本组合快速判断表（哪些组合实证可用/禁用）；自编译 wheel 无背书等常见坑。
+- **触发**：换 CANN、换 torch_npu 构建、重装服务器、新搭环境、或"换了版本后性能/精度莫名变差"。
 
 ### puncture-model-verify（流程层）
 

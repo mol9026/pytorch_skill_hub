@@ -66,6 +66,61 @@ GEMM/step + attention/step + norm/step 与 GPU 基准比对（±2 容差）：
 - **同模板原则**：一个模型的多组数据尽量用同一模板同一次脚本产出（v7 教训：
   v6 的 eval 新/train 旧混搭被 GPU 问数据来源）
 
+## 跨平台复采铁律（2026-11-13 增补，A5 教训）
+
+**给同一下游的第二套数据，格式不是"也能用"而是"必须逐字段同构"。**
+
+A5（950DT）复采时自造了聚合表（wall + kernel_table 三列）替代 A2 已验证的
+chrome trace 格式——被内网退回（"只有 kernel 汇总，dev_gap/CPU 单算子成本不可测"），
+返工一轮重采。教训拆解：
+
+1. **先读先行版本的落盘代码再写新脚本**：A2 的 aligned_gpu_format.py 用
+   `prof.export_chrome_trace` 落 trace.json——新平台采集脚本应逐行沿用，
+   只改平台相关部分（设备名/路径），不重设计输出格式
+2. **自造"轻量版"的隐藏代价**：聚合表丢失时间轴 → dev_gap、主机下发时序、
+   CPU op 成本全部不可独立复核 → 内网只能拿自报数，信任成本远高于省下的采集时间
+3. **派生列必须做自洽校验后才出包**（见下方数据管线门禁）
+
+## 数据管线自洽门禁（出包前 10 行脚本，必跑）
+
+派生列（avg、per-step、per-call 等再计算的列）是 bug 高发区——A5 采集脚本曾把
+步数除了两次（`avg = t/(c*steps)`，t 已含步数合计、c 已是事件总数），avg 列整体
+偏小 10×，16 组数据全中招，直接导致误报单次耗时、错误反驳内网 75.5×（后致歉撤回）。
+
+```python
+# pre_package_gate.py — 出包前对每份 kernel_details.csv/trace 聚合表跑一遍
+import csv, sys
+bad = 0
+for row in csv.DictReader(open(sys.argv[1])):
+    t, a, c = float(row["total_us"]), float(row["avg_us"]), int(row["count"])
+    if c > 0 and abs(a * c - t) > max(1.0, t * 0.01):   # 1% 容差
+        print("INCONSISTENT:", row["kernel_name"][:60], t, a, c)
+        bad += 1
+sys.exit(1 if bad else 0)
+```
+
+配套纪律：
+- **派生列语义显式化**：列名带后缀（`count_per_step` / `total_us_per_step` /
+  `avg_us_per_call`），不同口径的列禁止同名
+- **count 取整方式**：`c_events // steps` 会截断（events 非整倍数时丢精度），
+  优先用 chrome trace 原文让下游自己聚合，聚合列只作快速摘要
+- **每核自检句**："avg × count ≈ total？"——不过关的数据宁可标脏也不发
+- **错误更正协议**：发现已发出的数据有错 → 立即单独发更正邮件（撤回错误结论 +
+  致歉 + 不受影响结论清单 + 修正包 md5），不要等下次交付捎带
+
+## 模板：a5_collect_v2.py（chrome trace 版采集，A2 同构）
+
+本次返工的最终形态（A5 验证通过，4 模型 × 4 组 × chrome trace 原文）：
+
+```
+关键差异 vs 初版（初版已废弃）:
+  trace.json  ← prof.export_chrome_trace 原文（非自造聚合表）
+  kernel_details.csv ← count=trace 事件总量, avg=total/count（与 A2 同口径）
+  wall 直测与 trace 分离（bench 无 profiler / trace 有 profiler，互不污染）
+存档: 服务器 ~/scripts/a5_collect_v2.py（npu177/A5 类服务器），
+  归档于 00_交付文档/4模型性能优化项目_202611/ 引用的交付记录
+```
+
 ## 部署
 
 - NPU 服务器（npu177 类）：`~/scripts/aligned_20261105/` 有全套（align_v4.py 采集器 +

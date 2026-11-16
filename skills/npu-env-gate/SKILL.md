@@ -103,11 +103,33 @@ EOF
 | 9.1.0 | git1b64dad（自编译） | PASS | 6.7us | 可用（旧基线）|
 | 9.2.0 正式 | **git54e365d（自编译）** | **FAIL 0.82** | 70us | **禁用** |
 | 9.2.0-beta.2 | git14dc54e（自编译） | PASS | 3.6us | 可用 |
-| 9.2.0 正式 | **git14dc54e**（自编译） | PASS | **4.8us** | **推荐**（当前生产）|
+| 9.2.0 正式 | **git14dc54e**（自编译） | PASS | **4.8us** | **推荐**（当前生产，A2/910B2）|
 | 9.2.0 正式 | 2.16.0+git111ec0d | PASS（eval） | — | 可用（容器验证）|
+| **9.2.1（容器 cann:9.2.1-950-ubuntu22.04-py3.12-devel）** | **2.14.0 release** | PASS（A5 2/3/16L cos 0.999998/0.999997/0.999983） | 见下方 A5 行 | **可用（A5/950DT 生产，2026-11-11 验证）**|
 
 规律：**同 triton-ascend 3.6.0 下，病灶在 git54e365d 构建本身**；换构建即愈，
 CANN 9.1.0/9.2.0-beta.2/9.2.0 正式版均无罪。
+
+### A5 / Ascend 950DT 专档（2026-11-11~13 实测）
+
+- **识别**：`torch.npu.get_device_name(0)` = Ascend950DT_9582；后端
+  `device_props.is_a5()=True`（soc≥250 走 runtime 调度分支，跳过 group-dispatch 循环）、
+  `get_npu_vector_core_count()=64`、UB 256KB
+- **栈**：CANN 9.2.1 / torch 2.14.0+cpu / torch_npu 2.14.0 / triton-ascend 3.6.0.post2；
+  CANN 只在容器里（宿主机 `/usr/local/Ascend` 仅 driver），torch_npu env 常挂载宿主
+  miniconda（**多容器共享同一 site-packages**——在其中打 select_algorithm 类补丁会影响
+  所有容器，必须留备份并注明）
+- **已知缺陷复现矩阵**（vs A2）：select_algorithm 签名漂移复现（同款 4 形参补丁可解）；
+  ≥3 层精度缺陷未复现；train 图重入未复现（H1 模板）；**单 tile 归约退化复现且更重**
+  （fp16 RMSNorm 融合核 7.6-18.4ms/次，63/64 核空转，归约轴选反+两遍扫描——
+  定性为 triton-ascend 跨硬件缺陷，见 npu-fusion-gap-analyzer 指纹库）
+- **aclGraph 可用性**：`torch.npu.graph` + `torch.npu.NPUGraph` API 存在；
+  **sdpa（FA 算子）不可 capture**（capture_end 107025，"cross-stream capture … sub stream
+  last task not event record"；手写 attention 替换 sdpa 后 PASS，6 次尝试+隔离实验定案）。
+  纯链式算子可 capture（tiny matmul 链 replay 1.58×）。**凡模型含 FA，graph 模式即不可用**——
+  验收线"graph replay dev_gap ≤0.45"在此栈前提不成立
+- **host 下发开销**：单算子 launch 摊销 ~19.8μs（A2 1.6μs 的 12×）——小模型多 launch
+  场景（如 nanogpt 512 launches/step）wall 被 host 主导（60-74%），按团队界定属下发路径移交项
 
 ## 常见坑（本次踩过的）
 
@@ -122,6 +144,12 @@ CANN 9.1.0/9.2.0-beta.2/9.2.0 正式版均无罪。
 4. **"清缓存后崩" ≠ 新 bug**：`LoweringException: TypeError ... best_config_future`
    是 torch_npu `select_algorithm.py` 签名漂移（缺 `**kwargs`），一行修复，
    修前表现为"只有清缓存才崩"。
+5. **共享 env 打补丁（2026-11-13 增补）**：多容器挂载同一宿主 miniconda 时，
+   对 site-packages 的任何补丁（如 select_algorithm）对所有容器同时生效——
+   必须先备份（`.bak_<人>_<日期>`）并在交付材料注明"补丁应用在共享 env"。
+6. **A5 新机勿用宿主 CANN**：宿主机 `/usr/local/Ascend` 只有 driver，
+   `/root/cann-9.x` 可能是残缺安装（opp 符号链接断裂）——CANN 一律走容器，
+   先 `docker exec <容器> source set_env.sh && python -c "import torch_npu"` 冒烟再采数据。
 
 ## 相关 skill
 

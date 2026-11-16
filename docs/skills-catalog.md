@@ -13,15 +13,15 @@
 | NPU 用例挂了，想知道根因 | `torch-npu-test-failure-diagnose` | 只读日志分析，定位 torch_npu/CANN/上游 |
 | 模型图模式输出不对（cos 降/NaN/不确定） | `torch-npu-test-failure-diagnose` → `npu-precision-toolkit` | 先读日志，再跑实验验证 |
 | 上线前确认精度没退化 | `npu-precision-toolkit`（watchdog 门禁） | exit code 即门禁 |
-| **换 CANN/torch_npu 版本/重装环境后验收** | `npu-env-gate`（g13 门禁） | 3 分钟 4 项检查，专抓 g12 漏检的静默劣化 |
+| **换 CANN/torch_npu 版本/重装环境后验收** | `npu-env-gate`（g13 门禁） | 3 分钟 4 项检查，专抓 g12 漏检的静默劣化；含 A5/950DT 专档与 aclGraph FA 限制定案 |
 | 验证一个新模型的图模式精度 | `puncture-model-verify` | 穿刺标准协议 + 13 个模板 |
 | **按 GPU 口径重采对齐数据/发数据包** | `npu-align-gpu-format` | n_params 硬检查 + 4 目录格式 + 逐次 kernel，防口径缺口返工 |
 | **性能优化（dev_gap/加速比/GPU 差距）** | `npu-perf-optimization-playbook` | P0/P1/P2 三层归因 + 已证伪方向清单，防重走弯路 |
-| **融合差距分析/核验对比报告** | `npu-fusion-gap-analyzer` | trace 分桶 + 签名匹配陷阱 + 融合核解剖（判"名字里的 op 是不是真计算"） |
+| **融合差距分析/核验对比报告** | `npu-fusion-gap-analyzer` | trace 分桶 + 签名匹配陷阱 + 核解剖五点协议 + 裸核 tile A/B + 报告核验工作流（含我方撤回记录） |
 | 一个修复要定案/提 PR | `red-green-validation` | 隔离红绿灯，防止"修复不存在的问题"（rc2/rc3 教训） |
 | 服务器乱了/要备份/阶段收尾 | `server-workspace-hygiene` | 巡检→归档→备份→同步四步 |
 | 工作中沉淀了脚本/模板想共享 | `skill-harvest` | 三关判定 + 标准脚手架 |
-| 数据包/报告发 139 邮箱中转 | `npu-email-delivery` | SMTP 发送 + 限流退避 + md5 双写 + 打包规范 |
+| 数据包/报告发 139 邮箱中转 | `npu-email-delivery` | SMTP 发送 + 限流退避 + md5 双写 + 打包规范 + 附件大小限制/拆分协议 |
 | token 消耗异常/想知道模型怎么路由的 | `model-switch-guard` | 网关日志审计 + 缓存损失估算 |
 | 会话上下文管理/压缩提醒 | `usage-intelligence` | hooks 自动检测 + 收益账本 |
 

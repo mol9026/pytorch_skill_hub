@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 72% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793711235.543692
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 85% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793772661.1101983
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 85% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793775681.4409502
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 85% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793777661.8091154
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 86% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793779250.2855413
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 86% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793788249.5493
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 94% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793846516.4528522
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 94% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793847267.319495
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 95% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。",
+      "est_saved_total": 0,
+      "ts": 1793847924.0783617
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 96% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。 / 检测到相似任务模式（top-5 相似度 55%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793850606.538474
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 96% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。 / 检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793850714.348636
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 96% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。 / 检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793854012.1471772
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "上下文 96% 已过红区线（70%）且无新鲜状态文件。先说「写状态」把当前线索落盘，再 /compact，避免摘要丢线索。 / 检测到相似任务模式（top-5 相似度 68%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793854012.5880425
+    },
+    {
+      "kind": "compact-done",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "压缩时上下文 97%，状态文件陈旧或缺失，trigger=auto",
+      "context_usage": 0.9667,
+      "state_fresh": false,
+      "est_saved_per_turn": 915713,
+      "est_saved_total": 9157130,
+      "ts": 1793854155.3457956
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 56%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793855922.7288983
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856030.6458576
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 60%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856167.3449824
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856182.256572
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 56%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856329.1464205
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856339.7098546
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 61%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856364.268834
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856505.448359
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856531.8411846
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856662.908283
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856663.3949444
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856663.8532367
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856664.8106084
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856665.2648904
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856682.0685036
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856703.525538
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856729.9862325
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856744.7961686
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856764.0985346
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856788.3688583
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856813.0750628
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856835.6060114
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856851.7114296
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 61%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856883.8459065
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793856901.804649
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857041.9767652
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 60%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857262.1243556
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 57%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857313.1049483
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857341.8020737
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857373.5228837
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 60%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857695.2269583
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857718.9793155
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857749.2464168
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857781.057053
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857803.5370827
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857831.0657403
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857863.293888
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857890.132064
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793857918.937334
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858159.4468975
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858160.3803017
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858160.8384063
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858161.2925448
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858161.7525175
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858162.2050858
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858162.6585956
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858669.9118953
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858670.3759122
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858670.8303201
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858671.2822657
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858671.7409315
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858672.1896632
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858673.0829682
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858673.5532808
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858674.0027003
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858954.2966115
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793858985.8989398
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793859375.0172896
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793859375.4682336
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793859375.9377613
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793859560.0614214
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793859560.5248313
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 67%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862218.7668846
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862367.5267477
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 72%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862390.367699
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862695.2812529
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 67%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862695.7666032
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862736.1283772
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862762.5181763
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862794.743715
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793862908.1222744
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793863001.6687543
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 62%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793863002.1354377
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793863022.4057043
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 68%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793863600.7308447
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793863638.0391867
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 68%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793864211.6255836
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 70%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793864645.7452118
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 67%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793864916.0363846
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793865096.2289467
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 68%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793865386.1577306
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 61%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793865408.4122293
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 65%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793865721.827668
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793867994.5101354
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 52%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793870014.753163
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 68%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793880983.5869772
+    },
+    {
+      "kind": "advice-shown",
+      "session": "0bbdb9f5-d85b-48df-8055-ee8aeb4c551c",
+      "note": "检测到相似任务模式（top-5 相似度 64%，历史 >=3 次）——可 skill 化候选。要封装成技能吗？（说「封装」进入流程；忽略则跳过）",
+      "est_saved_total": 0,
+      "ts": 1793881667.1805773
+    }
+  ]
+}

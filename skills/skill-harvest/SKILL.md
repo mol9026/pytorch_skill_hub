@@ -88,6 +88,22 @@ skills/<skill-name>/
 | model-switch-guard | CC Switch 网关日志审计（23 天 4256 请求实测，4 类事件 0 误报） | 2026-10-12 |
 | npu-fleet-ops | NPU 机群运维（4 台接入/审计/备份/重装迁移实战） | 2026-10-16 |
 
+
+## 增量归集记录（2026-11-13，A5/A2 迭代轮）
+
+本轮不立新 skill，12 项成果增量并入 4 个现有 skill（承接点已存在的走增量，防双份漂移）：
+
+| 承接 skill | 并入内容 |
+|-----------|---------|
+| npu-align-gpu-format | 跨平台复采铁律（格式逐字段同构）、数据管线自洽门禁（avg×count≈total）、a5_collect_v2 模板 |
+| npu-fusion-gap-analyzer | 核解剖五点操作协议、裸核 tile A/B 法、2 条新指纹（单 tile 退化/matmul 下沉误判）、2 条撤回记录（RoPE 收敛/75.5× 反驳）、内网报告核验工作流、profiler 放大倍率 |
+| npu-email-delivery | 坑 5 附件大小上限+拆分协议、坑 1 限流签名扩展（SSL handshake timeout） |
+| npu-env-gate | A5/950DT 环境专档（版本组合表 A5 行 + 缺陷复现矩阵 + aclGraph FA 不可 capture 定案 + 坑 5/6） |
+| npu-perf-optimization-playbook | 口径纪律 6 条（profiler 放大校准/差分法/per-call 直算/count 口径/compile 倍数适用范围/dtype 实跑标注）+ 缺陷速查 3 行 |
+
+不归集：交付记录/verdict JSON（一次性证据）、问题单文档（项目交付物，留 00_交付文档）、
+aclGraph 试验脚本（结论已并入 env-gate，脚本本体一次性）。
+
 ## 待归集候选（性能方向预铺，2026-10-09 勘察）
 
 | 候选 | 状态 | 说明 |

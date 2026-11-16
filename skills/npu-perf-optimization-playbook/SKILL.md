@@ -79,6 +79,29 @@ compile 融合 9.84us < F.gelu eager 21.6 < bare-triton 51 < eager 展开 187
 | ≥3 层整图 cos 骤降 | git54e365d 构建缺陷 | 换 git14dc54e+ |
 | 清缓存后 tuned_mm TypeError | select_algorithm 签名漂移 | 补 4 参数（diff 在 report_pkg） |
 | LN/归约融合 kernel 慢一个量级 | 同构建缺陷（或老 triton-ascend） | 先查构建版本 |
+| 归约融合核慢 100×+ 且 wall 几乎全在它 | 单 tile 归约退化（跨硬件，A2/A5 同病） | 核解剖定位（npu-fusion-gap-analyzer 五点协议）→ 上报 autotune 修复；应用层可试 native RMSNorm 替换绕行 |
+| 小模型 compile wall 远大于 kernel 时间 | host 下发开销（A5 特有 ~19.8μs/launch，A2 1.6μs） | graph 模式（注意 FA 不可 capture 限制，见 npu-env-gate）→ 移交下发路径 |
+| profiler 里 kernel 时长比 E2E 差分推算的大数倍 | msprof/Kineto 序列化放大 | 见下方口径纪律 #6 |
+
+## 口径纪律（2026-11-13 增补，A5 轮实证）
+
+1. **profiler 放大倍率必须校准**：msprof/Kineto 序列化会放大 kernel 时长——
+   实测 A2 ≈2.5×、A5 ≈2.6×（profiler trace 层均 vs 多层数 E2E 差分推算的层均）。
+   per-call 数字跨平台/跨 profiler 版本对比前先校准；对外报数优先用
+   无 profiler 的 wall 直测 + 时间占比，profiler 数字注明"含放大"
+2. **干净口径差分法**：想知道"每层真实成本"又不想吃放大——跑 1/2/4 层三档
+   E2E 直测（无 profiler），相邻层数相减得层际边际（实测 A5 fp16 train 6.3-6.5ms/层，
+   与 50 层 profiler 推算的 16.7ms/层相除即得放大倍率）
+3. **per-call 一律 total/count 直算**：聚合表中"现成的 avg 列"可能含生成期 bug
+   （A5 曾 avg 列 10× 偏小，16 组全中招）——用 total÷count 重算并做
+   `avg×count≈total` 自洽校验（1% 容差），不一致即数据管线有 bug，先修管线再分析
+4. **跨平台 count 口径**：A2 类脚本 count=trace 事件总量；A5 初版 count=每 step
+   （floor 截断）——两个口径混用会让 launch/step 差一个数量级。列名显式化
+   （`count_per_step`/`total_us_per_step`/`avg_us_per_call`）+ 文档注明
+5. **compile 倍数的适用范围**：平台侧缺陷未修复时，compile 倍数只能作
+   "缺陷放大倍数"与"修复验收基线"，不能对外当平台性能——平台能力表述用 eager 读数
+6. **dtype 标注以实跑为准**：模板默认参数可能与标注不符（llama1_meta 曾标 fp16
+   实跑 fp32，被内网复核发现）——meta.json 的 dtype 从实际模型参数读取，不抄模板注释
 
 ## 部署
 

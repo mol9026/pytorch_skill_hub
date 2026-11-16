@@ -15,3 +15,4 @@ htmlcov/
 .claude/settings.local.json
 .claude/usage-intelligence/
 .claude/tmp_*
+.claude/.claude/
